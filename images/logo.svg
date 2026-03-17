@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 569.17 72.06">
+  <g>
+    <rect x="1" y="1.14" width="567.17" height="69.65" fill="#f4342f" stroke="#231f20" stroke-miterlimit="10" stroke-width="2"/>
+    <g>
+      <polyline points="1.11 19.78 52.16 71.02 1 70.79 1.11 19.78" fill="#606062" stroke="#231f20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <polyline points="1 19.78 1 1.14 56.89 1.18 126.54 70.83 52.26 71.06 1 19.8" fill="#808185" stroke="#231f20" stroke-miterlimit="10" stroke-width="2"/>
+    </g>
+  </g>
+  <text transform="translate(119.45 52.1)" fill="#fff" font-family="Arial-Black, &apos;Arial Black&apos;" font-size="51.05" font-weight="800" letter-spacing="-.04em"><tspan x="0" y="0">APPELMANS</tspan></text>
+  <g>
+    <polyline points="568.06 19.64 516.98 70.93 568.17 70.65 568.06 19.64" fill="#606062" stroke="#231f20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <polyline points="568.17 19.64 568.17 1 512.28 1.04 442.63 70.69 516.91 70.93 568.17 19.66" fill="#808185" stroke="#231f20" stroke-miterlimit="10" stroke-width="2"/>
+  </g>
+</svg>
